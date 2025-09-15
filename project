@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Experiment 4: CSS Types</title>
+  
+  <!-- Internal CSS -->
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: navy;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    p {
+      font-size: 16px;
+      margin: 20px;
+    }
+    .internal {
+      color: darkgreen;
+      font-weight: bold;
+    }
+  </style>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 style="color: yellow;">This is Inline CSS Example</h1> <!-- Inline CSS -->
+    <h2 class="internal">This is Internal CSS Example</h2>
+    <h3 class="external">This is External CSS Example</h3>
+  </header>
+
+  <main>
+    <p>
+      Inline CSS applies styles directly to elements using the <code>style</code> attribute.
+    </p>
+    <p>
+      Internal CSS is written inside the <code>&lt;style&gt;</code> tag in the head section.
+    </p>
+    <p>
+      External CSS is linked from a separate stylesheet file (style.css).
+    </p>
+  </main>
+</body>
+</html>
